@@ -1,4 +1,3 @@
-# Usage
 To delete a module, just do:
 ```bash
 php artisan modulify:delete your_module_name
