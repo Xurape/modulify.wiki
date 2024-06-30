@@ -21,6 +21,11 @@ First, we need to download the dependency with [composer](https://getcomposer.or
 composer require xurape/modulify
 ```
 
+Or, if you're using sail:
+```bash
+sail composer require xurape/modulify
+```
+
 Then, we don't need to do anything else since the package will do the configuration for you :)
-Now, how about creating your first module?
+Now, how about [creating your first module?](https://github.com/Xurape/modulify/wiki/%F0%9F%92%AA-Creating-your-first-module)
 
