@@ -28,4 +28,5 @@ It will automatically create a module called `Users` in the `App\Modules\` direc
 | `App\Modules\Providers` | Module providers, including the default service provider |
 | `App\Modules\Resources\views` | Module views |
 
+This will automatically register the module in laravel's providers (`bootstrap\providers.php`) file, if you delete the module manually be sure to remove it from there too!
 
